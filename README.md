@@ -10,6 +10,8 @@ The environment supports Python, Bash, Lua, YAML, HTML, and Markdown. Everything
 
 Just clone, stow, and code.
 
+![neovim](https://github.com/tuxwobb/nvim-dotfiles/tree/main/images/neovim.png)
+
 ## Requirements
 
 - Neovim >= 0.10

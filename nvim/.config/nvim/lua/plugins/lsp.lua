@@ -40,7 +40,6 @@ return {
 				},
 			},
 		})
-
 		vim.lsp.enable("lua_ls")
 
 		-- YAML Language Server
@@ -64,7 +63,18 @@ return {
 				},
 			},
 		})
-
 		vim.lsp.enable("yamlls")
+
+		-- C/C++ Language Server
+		vim.lsp.config("clangd", {
+			cmd = {
+				"clangd",
+				"--background-index",
+				"--clang-tidy",
+				"--completion-style=detailed",
+				"--header-insertion=iwyu",
+			},
+		})
+		vim.lsp.enable("clangd")
 	end,
 }

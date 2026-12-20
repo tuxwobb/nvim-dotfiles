@@ -11,6 +11,8 @@ return {
 			yaml = { "prettierd" },
 			json = { "prettierd" },
 			html = { "prettierd" },
+			c = { "clang-format" },
+			cpp = { "clang-format" },
 		},
 
 		formatters = {

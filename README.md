@@ -2,7 +2,7 @@
 
 My personal Neovim configuration.
 
-The environment supports Python, Bash, Lua, YAML, HTML, and Markdown. Everything simple and portable. It is very easy to extend another languages.
+The environment supports Python, Bash, Lua, C, C++, YAML, HTML, and Markdown. Everything simple and portable. It is very easy to extend another languages.
 
 - No manual plugin setup
 - No rebuilding configurations from scratch

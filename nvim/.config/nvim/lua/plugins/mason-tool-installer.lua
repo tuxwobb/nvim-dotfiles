@@ -17,6 +17,8 @@ return {
 			"shfmt",
 			"stylua",
 			"yaml-language-server",
+			"clangd",
+			"clang-format",
 		},
 
 		auto_update = false,

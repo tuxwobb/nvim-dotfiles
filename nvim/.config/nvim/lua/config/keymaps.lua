@@ -139,6 +139,7 @@ require("which-key").add({
 	{ "<leader>a", group = "AI / Copilot" },
 	{ "<leader>b", group = "Buffer" },
 	{ "<leader>t", group = "Terminal" },
+	{ "<leader>o", group = "Orgmode" },
 })
 
 -- Local leader

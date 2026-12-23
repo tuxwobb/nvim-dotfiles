@@ -17,7 +17,7 @@ return {
 			"shfmt",
 			"stylua",
 			"yaml-language-server",
-			"clangd",
+			-- "clangd",
 			"clang-format",
 		},
 

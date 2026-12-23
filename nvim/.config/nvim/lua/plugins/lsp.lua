@@ -11,7 +11,7 @@ return {
 				},
 			},
 		})
-		vim.lsp.enable("bashls")
+		-- vim.lsp.enable("bashls")
 
 		-- Python Language Server
 		vim.lsp.config("basedpyright", {
@@ -24,8 +24,8 @@ return {
 				},
 			},
 		})
-		vim.lsp.enable("basedpyright")
-		vim.lsp.enable("ruff")
+		-- vim.lsp.enable("basedpyright")
+		-- vim.lsp.enable("ruff")
 
 		-- Lua Language Server
 		vim.lsp.config("lua_ls", {
@@ -40,7 +40,7 @@ return {
 				},
 			},
 		})
-		vim.lsp.enable("lua_ls")
+		-- vim.lsp.enable("lua_ls")
 
 		-- YAML Language Server
 		vim.lsp.config("yamlls", {
@@ -63,7 +63,7 @@ return {
 				},
 			},
 		})
-		vim.lsp.enable("yamlls")
+		-- vim.lsp.enable("yamlls")
 
 		-- C/C++ Language Server
 		vim.lsp.config("clangd", {
@@ -75,6 +75,6 @@ return {
 				"--header-insertion=iwyu",
 			},
 		})
-		vim.lsp.enable("clangd")
+		-- vim.lsp.enable("clangd")
 	end,
 }
